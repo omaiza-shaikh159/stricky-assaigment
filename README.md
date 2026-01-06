@@ -1,0 +1,1 @@
+# stricky-assaigment
